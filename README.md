@@ -2,6 +2,8 @@
 
 # paperplane: send real mail from an AI agent
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sendpaperplane-paperplane-mcp-296bd684/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sendpaperplane-paperplane-mcp-296bd684)
+
 paperplane prints and mails USPS letters and certified mail from an MCP tool or API call. No account needed, a free sandbox, and one all-in [price](https://sendpaperplane.com/pricing) shown before anything prints.
 
 ## Add to Claude
