@@ -1,0 +1,22 @@
+{
+  "name": "paperplane",
+  "displayName": "paperplane",
+  "version": "1.0.0",
+  "description": "Send real USPS letters and certified mail from your agent.",
+  "author": {
+    "name": "Paperplane",
+    "email": "help@sendpaperplane.com"
+  },
+  "homepage": "https://sendpaperplane.com",
+  "repository": "https://github.com/sendpaperplane/paperplane-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mail",
+    "usps",
+    "certified-mail",
+    "letters",
+    "mcp"
+  ],
+  "logo": "https://sendpaperplane.com/brand/icon-512.png",
+  "mcpServers": "./mcp.json"
+}
