@@ -1,0 +1,8 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sendpaperplane/mail",
+  "description": "Print and mail physical USPS letters from $0.99 via MCP/API. No account needed. Free sandbox.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sendpaperplane.com",
+  "remotes": [{ "type": "streamable-http", "url": "https://sendpaperplane.com/api/mcp" }]
+}
