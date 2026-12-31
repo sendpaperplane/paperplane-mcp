@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "paperplane": {
+      "url": "https://sendpaperplane.com/api/mcp"
+    }
+  }
+}
