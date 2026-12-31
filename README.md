@@ -1,6 +1,8 @@
+<a href="https://sendpaperplane.com"><img src="https://raw.githubusercontent.com/sendpaperplane/paperplane-mcp/main/assets/banner.jpg" alt="paperplane: send real mail from an AI agent. A hand holding an airmail envelope against a blue wall." width="100%"></a>
+
 # paperplane: send real mail from an AI agent
 
-paperplane prints and mails USPS letters and certified mail from an MCP tool or API call. Letters from $0.99, no account needed, free sandbox.
+paperplane prints and mails USPS letters and certified mail from an MCP tool or API call. No account needed, a free sandbox, and one all-in [price](https://sendpaperplane.com/pricing) shown before anything prints.
 
 **Remote MCP server (streamable HTTP, no API key):** `https://sendpaperplane.com/api/mcp`
 
@@ -17,7 +19,7 @@ Cursor, Cline, VS Code and other clients:
 ## How it works
 
 1. `quote_letter` returns the exact price and a single-use confirmation token.
-2. `send_letter` mails it. A send is never the first call, and a person approves payment on a secure page. Add `sandbox: true` to rehearse with nothing mailed or charged.
+2. `send_letter` mails it. A send is never the first call, and a person approves payment on a secure page, unless you pass a prepaid credit code. Add `sandbox: true` to rehearse with nothing mailed or charged.
 3. `get_letter_status` tracks it.
 
 ## Links
