@@ -2,7 +2,9 @@
 
 This is a remote MCP server. There is nothing to build or run, and no API key.
 
-Add this to the MCP settings:
+In Claude (web, desktop or mobile), add it from the Claude directory: https://claude.ai/directory/paperplane
+
+In any other client, add this to the MCP settings:
 
     { "mcpServers": { "paperplane": { "type": "streamableHttp", "url": "https://sendpaperplane.com/api/mcp" } } }
 

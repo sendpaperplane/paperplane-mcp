@@ -4,9 +4,13 @@
 
 paperplane prints and mails USPS letters and certified mail from an MCP tool or API call. No account needed, a free sandbox, and one all-in [price](https://sendpaperplane.com/pricing) shown before anything prints.
 
-**Remote MCP server (streamable HTTP, no API key):** `https://sendpaperplane.com/api/mcp`
+## Add to Claude
 
-## Install
+[**Add paperplane from the Claude directory**](https://claude.ai/directory/paperplane). It works in Claude on the web, desktop and mobile, with nothing to paste.
+
+## Other clients
+
+**Remote MCP server (streamable HTTP, no API key):** `https://sendpaperplane.com/api/mcp`
 
 Claude Code:
 
