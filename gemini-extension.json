@@ -1,0 +1,11 @@
+{
+  "name": "paperplane",
+  "version": "1.0.0",
+  "description": "Send real USPS letters and certified mail from your agent.",
+  "mcpServers": {
+    "paperplane": {
+      "type": "http",
+      "url": "https://sendpaperplane.com/api/mcp"
+    }
+  }
+}
