@@ -1,0 +1,12 @@
+{
+  "name": "sendpaperplane",
+  "owner": { "name": "Paperplane", "email": "help@sendpaperplane.com" },
+  "metadata": { "description": "Plugins from paperplane, which prints and mails real USPS letters." },
+  "plugins": [
+    {
+      "name": "paperplane",
+      "source": "./claude-plugin",
+      "description": "Print and mail real USPS letters and certified mail from Claude."
+    }
+  ]
+}
